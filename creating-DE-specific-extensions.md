@@ -40,6 +40,6 @@ class UnityLauncher(dbus.service.Object):
 3. You can add you launcher to _launchers_ dict, like ``'ubuntu': UnityLauncher``. As dict key you need to use _$DESKTOP_SESSION_ variable.
 
 ## executable services
-1. Create you service in _everpad/specific/DENAME_, as example you can see [unity lens](https://github.com/nvbn/everpad/blob/master/everpad/specific/unity/lens.py)
+1. Create you service in _everpad/specific/DENAME_, as example you can see [unity lens](https://github.com/nvbn/everpad/blob/master/everpad/specific/unity/lens.py) and [kde runner](https://github.com/nvbn/everpad/blob/master/everpad/specific/kde/everpad_runner.py)
 2. Add it to _setup.py_ _entry_points_ section.
 3. Put addition files to _data/_ and add it to _setup.py_.
