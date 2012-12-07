@@ -19,7 +19,7 @@ Clone repository and install everpad:
 ```
 git clone git@github.com:nvbn/everpad.git
 cd everpad
-python setup.py
+python setup.py install
 ```
 
 
