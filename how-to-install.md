@@ -1,6 +1,6 @@
 ## In ubuntu
 
-Ubuntu useres can install everpad from [ppa](https://launchpad.net/~nvbn-rm/+archive/ppa):
+Ubuntu users can install everpad from [ppa](https://launchpad.net/~nvbn-rm/+archive/ppa):
 ```
 sudo add-apt-repository ppa:nvbn-rm/ppa
 sudo apt-get update
