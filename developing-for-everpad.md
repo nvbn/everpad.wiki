@@ -1,8 +1,14 @@
 ## On debian/ubuntu
-Assuming you don't already have git installed, but have the ppa added, something like this should work.
+You will still need to add the ppa to develop. You will also need git installed. These tasks can be accomplished by typing the following:
+```
+sudo add-apt-repository ppa:nvbn-rm/ppa
+sudo apt-get update
+sudo apt-get install git
+```
+
+Now just pull the everpad dependencies and grab the source code from the GitHub repository:
 
 ```
-sudo apt-get install git
 sudo apt-get build-dep everpad
 git clone git://github.com/nvbn/everpad.git everpad-git
 cd everpad-git
