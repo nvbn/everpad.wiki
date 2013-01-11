@@ -12,13 +12,13 @@ sudo apt-get install everpad
 You need to install alternatives for ubuntu packages:
 ```
 python-pyside.qtcore ,python-pyside.qtgui, python-dbus, python-beautifulsoup, python-pysqlite2, 
-python-keyring, python-support, python-sqlalchemy, python-oauth2, python-unity-singlet, python-magic,
-python-pyside.qtwebkit, python-html2text, gtk2-engines-pixbuf
+python-keyring, python-support, python-sqlalchemy, python-oauth2, python-magic,
+python-pyside.qtwebkit, python-html2text, gtk2-engines-pixbuf, python-regex
 ```
 
 And optionaly:
 ```
-sni-qt
+sni-qt, python-unity-singlet
 ```
 
 Clone repository and install everpad:
@@ -30,4 +30,8 @@ python setup.py install
 
 
 ## Gnome shell
-For properly work of everpad in gnome shell you need to install [Top icons extension](https://extensions.gnome.org/extension/495/topicons/).
+You can find everpad in notification area:
+
+![notification area](http://ubuntuone.com/3CMesDnvAWrir1y7hGluuB)
+
+For tray icon you need to install [Top icons extension](https://extensions.gnome.org/extension/495/topicons/).
