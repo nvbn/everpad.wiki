@@ -1,4 +1,4 @@
-## In ubuntu
+## In ubuntu 12.04+
 
 Ubuntu users can install everpad from [ppa](https://launchpad.net/~nvbn-rm/+archive/ppa):
 ```
