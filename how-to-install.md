@@ -13,7 +13,7 @@ You need to install alternatives for ubuntu packages:
 ```
 python-pyside.qtcore ,python-pyside.qtgui, python-dbus, python-beautifulsoup, python-pysqlite2, 
 python-keyring, python-support, python-sqlalchemy, python-oauth2, python-magic,
-python-pyside.qtwebkit, python-html2text, gtk2-engines-pixbuf, python-regex
+python-pyside.qtwebkit, python-html2text, gtk2-engines-pixbuf, python-regex, python-setuptools
 ```
 
 And optionaly:
