@@ -23,7 +23,7 @@ sni-qt, python-unity-singlet
 
 Clone repository and install everpad:
 ```
-git clone git@github.com:nvbn/everpad.git
+git clone https://github.com/nvbn/everpad.git
 cd everpad
 python setup.py install
 ```
