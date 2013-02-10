@@ -20,7 +20,7 @@ Then make sure you've closed the indicator (click Exit from the everpad unity ap
 ```
 python everpad/provider/daemon.py  # for provider
 python everpad/pad/indicator.py  # for indicator
-python everpad/lens.py  # for unity lens
+python everpad/specific/unity/lens.py  # for unity lens
 ```
 
 When you're done, you should be able to run 
