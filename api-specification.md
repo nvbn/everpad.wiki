@@ -7,7 +7,7 @@ In everyday use please use `everpad.tools.get_provider` and `everpad.tools.get_p
 ## Basetypes
 For basetypes please use classes from `everpad.basetypes`, for creating new basetype inherit `DbusSendable` and fill `fields` with tuple of pairs ``(name, signature)``.
 
-```
+```python
 class DbusSendable(object):
     @classmethod
     def from_obj(cls, data):
