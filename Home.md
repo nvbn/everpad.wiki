@@ -2,7 +2,7 @@ Welcome to the everpad wiki!
 
 [How to install](https://github.com/nvbn/everpad/wiki/how-to-install)
 
-[Receiving debug information](https://github.com/nvbn/everpad/wiki/Receiving-debug-information_
+[Receiving debug information](https://github.com/nvbn/everpad/wiki/Receiving-debug-information)
 
 [Developing for everpad](https://github.com/nvbn/everpad/wiki/developing-for-everpad)
 
