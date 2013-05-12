@@ -1,6 +1,6 @@
-Firstly you need to read and understood [api specification](https://github.com/nvbn/everpad/wiki/api-specification).
+Firstly you need to have read and understood the [api specification](https://github.com/nvbn/everpad/wiki/api-specification).
 
-All DE specific items you should put to _everpad/specific/DENAME_, as example for unity is _everpad/specific/unity_. Everpad support launchers and executable services as extensions.
+All DE specific items should be added to _everpad/specific/DENAME_, as example for unity is _everpad/specific/unity_. Everpad support launchers and executable services as extensions.
 
 ## Launchers
 1. Create _launcher.py_ in _everpad/specific/DENAME_.
@@ -40,6 +40,6 @@ class UnityLauncher(dbus.service.Object):
 3. You can add you launcher to _launchers_ dict, like ``'ubuntu': UnityLauncher``. As dict key you need to use _$DESKTOP_SESSION_ variable.
 
 ## executable services
-1. Create you service in _everpad/specific/DENAME_, as example you can see [unity lens](https://github.com/nvbn/everpad/blob/master/everpad/specific/unity/lens.py) and [kde runner](https://github.com/nvbn/everpad/blob/master/everpad/specific/kde/everpad_runner.py)
+1. Create your service in _everpad/specific/DENAME_, as an example you can see [unity lens](https://github.com/nvbn/everpad/blob/master/everpad/specific/unity/lens.py) and [kde runner](https://github.com/nvbn/everpad/blob/master/everpad/specific/kde/everpad_runner.py)
 2. Add it to _setup.py_ _entry_points_ section.
-3. Put addition files to _data/_ and add it to _setup.py_.
+3. Put additional files in _data/_ and add them to _setup.py_.
