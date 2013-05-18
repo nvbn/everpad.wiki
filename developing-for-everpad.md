@@ -17,10 +17,10 @@ sudo python setup.py develop
 
 Then make sure you've closed the indicator (click Exit from the everpad unity applet(?)) and killed lens and provider(`killall everpad everpad-lens everpad-provider`) and back on the console:
 
-```
-python everpad/provider/daemon.py  # for provider
-python everpad/pad/indicator.py  # for indicator
-python everpad/specific/unity/lens.py  # for unity lens
+```bash
+everpad-provider  # for provider
+everpad           # for indicator
+everpad-lens      # for unity lens
 ```
 
 When you're done, you should be able to run 
@@ -48,10 +48,10 @@ python setup.py develop
 
 Then make sure you've closed the indicator (click Exit from the everpad unity applet(?)) and killed lens and provider(`killall everpad everpad-lens everpad-provider`) and back on the console:
 
-```
-python everpad/provider/daemon.py  # for provider
-python everpad/pad/indicator.py  # for indicator
-python everpad/specific/unity/lens.py  # for unity lens
+```bash
+everpad-provider  # for provider
+everpad           # for indicator
+everpad-lens      # for unity lens
 ```
 
 When you're done, you should be able to run 
