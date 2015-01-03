@@ -20,7 +20,10 @@ And optionaly:
 ```
 sni-qt, python-unity-singlet
 ```
-
+On Debian I also had to run
+```
+apt-get install cmake qmake libqt4-dev python-dev
+```
 Clone repository and install everpad:
 ```
 git clone https://github.com/nvbn/everpad.git
